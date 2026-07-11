@@ -1,0 +1,57 @@
+.banana-island-overlay[hidden]{display:none!important}
+.banana-island-overlay{
+  position:fixed;
+  z-index:18;
+  pointer-events:none;
+  overflow:hidden;
+  contain:layout paint;
+}
+.island-screen-title{
+  position:absolute;
+  top:14px;
+  left:14px;
+  max-width:min(50%,330px);
+  padding:9px 13px 10px;
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:15px;
+  background:rgba(7,14,29,.58);
+  box-shadow:0 10px 28px rgba(0,0,0,.24);
+  backdrop-filter:blur(6px);
+}
+.island-screen-title span{
+  display:block;
+  color:#91efff;
+  font-size:9px;
+  font-weight:950;
+  letter-spacing:.18em;
+  line-height:1;
+}
+.island-screen-title strong{
+  display:block;
+  margin-top:4px;
+  color:#fff;
+  font-size:clamp(14px,2.2vw,22px);
+  font-weight:950;
+  line-height:1.08;
+  letter-spacing:-.025em;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+.mobile-level-label span{
+  max-width:min(48vw,290px)!important;
+  white-space:normal!important;
+  overflow:visible!important;
+  text-overflow:clip!important;
+  line-height:1.08!important;
+}
+@media (max-width:600px){
+  .island-screen-title{top:10px;left:10px;max-width:56%;padding:7px 10px 8px}
+  .island-screen-title strong{font-size:13px}
+  .mobile-level-label{max-width:44vw}
+  .mobile-level-label span{max-width:44vw!important;font-size:11px!important}
+}
+@media (orientation:landscape) and (max-height:650px){
+  .island-screen-title{top:58px;left:10px;max-width:34%;padding:7px 10px}
+  .island-screen-title span{font-size:8px}
+  .island-screen-title strong{font-size:13px}
+}
